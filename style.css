@@ -1,0 +1,55 @@
+/* Simple beginner-level website: one stylesheet for all four pages. */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #283d2d; background: #faf8f1; line-height: 1.5; }
+header { background: #fff; border-bottom: 3px solid #dca737; }
+.header-content { max-width: 1060px; margin: auto; padding: 14px 20px; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+.brand { display: flex; align-items: center; gap: 10px; color: #2c533b; font-size: 20px; font-weight: bold; text-decoration: none; }
+.brand img { width: 62px; height: 62px; object-fit: contain; }
+.brand small { display: block; font-size: 12px; font-weight: normal; }
+nav { display: flex; gap: 15px; flex-wrap: wrap; }
+nav a { color: #2c533b; text-decoration: none; font-size: 14px; font-weight: bold; padding: 6px 0; }
+nav a.active, nav a:hover { border-bottom: 2px solid #c58d22; }
+main { max-width: 1060px; margin: auto; padding: 26px 20px 36px; }
+section { margin-bottom: 24px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 8px 0 15px; color: #244932; }
+h2 { font-size: 23px; color: #244932; margin: 18px 0 12px; }
+h3 { font-size: 17px; margin: 0 0 6px; color: #31583c; }
+p { margin: 0 0 12px; }
+.eyebrow { font-size: 12px; font-weight: bold; color: #4e6845; }
+.intro { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: center; background: #eef2e6; padding: 22px; border-radius: 6px; }
+.button { display: inline-block; background: #e3af43; color: #253b29; font-weight: bold; text-decoration: none; padding: 10px 17px; border-radius: 4px; margin-top: 5px; }
+.two-photos, .mode-images { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; align-items: start; }
+figure { margin: 0; text-align: center; }
+figure img { width: 100%; max-width: 275px; height: auto; display: block; margin: 0 auto; border-radius: 4px; }
+figcaption { font-size: 13px; font-weight: bold; padding-top: 6px; }
+.two-photos .note { grid-column: 1 / -1; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 12px 0 20px; }
+.cards article, .panel { background: white; padding: 15px; border: 1px solid #d8dfcf; border-top: 3px solid #4c7554; }
+.cards p { margin-bottom: 0; }
+.steps { grid-template-columns: repeat(2, 1fr); }
+.mode-images { max-width: 600px; margin: 15px auto; }
+.note { background: #fff4d8; padding: 10px; font-size: 13px; border-left: 3px solid #dca737; }
+.table-wrap { overflow-x: auto; margin-bottom: 15px; }
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { border: 1px solid #d6dfd0; text-align: left; padding: 10px; font-size: 14px; }
+thead th { background: #dce8d7; }
+.contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.panel h2 { margin-top: 0; }
+fieldset { padding: 0; border: 0; margin: 0; }
+label { display: block; font-size: 14px; font-weight: bold; margin: 10px 0 4px; }
+select, textarea { width: 100%; padding: 9px; border: 1px solid #c6cfc3; border-radius: 3px; font: inherit; background: #f4f4f4; color: #485345; }
+button { background: #e9d4a0; color: #594c29; border: 0; padding: 10px 14px; margin-top: 8px; border-radius: 3px; }
+a { color: #31583c; }
+footer { background: #244932; color: #fff; text-align: center; padding: 18px 20px; font-size: 13px; }
+footer p { margin: 3px 0; }
+@media (max-width: 650px) {
+  .header-content { padding: 12px 15px; gap: 8px; }
+  nav { gap: 12px; }
+  nav a { font-size: 13px; }
+  main { padding: 18px 15px; }
+  h1 { font-size: 27px; }
+  .intro, .contact-layout, .cards, .steps { grid-template-columns: 1fr; }
+  .intro { padding: 16px; gap: 16px; }
+  .mode-images, .two-photos { gap: 8px; }
+  th, td { padding: 7px; font-size: 12px; }
+}
